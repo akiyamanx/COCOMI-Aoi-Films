@@ -4,6 +4,7 @@
 
 | 日付 | ファイル | 内容 |
 |---|---|---|
+| 2026-12-03 | videos/2026-12-03_blender_skills_dance.mp4 | blender-skillsで作った葵の8秒ダンス試作(8秒・1280x720・24fps・音なし)。Blender 5.2.5 LTSをヘッドレスで実行。動きは手続きキーフレーム(モキャプ不使用)。スカートと髪はクロスシミュレーション。確認用: videos/2026-12-03_blender_skills_dance_still.png / _contact.png |
 | 2026-10-27 | videos/2026-10-27_dragon_rise.mp4 | 3DCG『龍が霧の地面から現れ、雲へ昇る』(7.6秒・1280x720・24fps・音あり)。Blender 4.5 LTS(Cycles CPU)+ Python で手続き生成。外部のモデルや素材は不使用 |
 | 2026-10-27 | html/24h_log_v2.html | 動く紙芝居『24時間ログ』(HTML単体。1周目と2周目で内容が変わる。音はWebAudio合成) |
 | 2026-10-27 | videos/2026-10-27_24h_log_pass1_silent.mp4 / _pass2_silent.mp4 | 上の作品の確認用動画(無音) |
